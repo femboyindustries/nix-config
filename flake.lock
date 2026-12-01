@@ -156,11 +156,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1793355509,
-        "narHash": "sha256-/Zs18x+IW4LuVH0rKxra0WPRgsk0DQsi0Bwkf8sOC5c=",
+        "lastModified": 1795958226,
+        "narHash": "sha256-cwreYPsXjb0jPbE1BJAugOc+xXi4UfH6U3WLJJ3NBdU=",
         "owner": "nixos",
         "repo": "nixos-hardware",
-        "rev": "04c6b94fa104bc23650983a4513aea196794d321",
+        "rev": "ea392e95934155edf72f1caece1d6ba4d05cbcbb",
         "type": "github"
       },
       "original": {
@@ -187,11 +187,11 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1793646512,
-        "narHash": "sha256-PQCa0azC8r5nzOxCtwg8l0KqtQ8Mvt+7gMvYMRaApIk=",
+        "lastModified": 1796131533,
+        "narHash": "sha256-SUdei+GeONa2FiN3+zEwc8TSYvJXSr4eb9ppZ+6q5Wg=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c0ec71aa324e94f9f62493cf7d9d1a83ea6256dc",
+        "rev": "ce07ad348311c059420c975d2a88e5381b706919",
         "type": "github"
       },
       "original": {
@@ -215,11 +215,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1793644210,
-        "narHash": "sha256-5yrDN5fFzDHLBLXoukYnm9VRwyqazBQegGcheV3tTyw=",
+        "lastModified": 1796129256,
+        "narHash": "sha256-H0vk2GuDVlhalYyVAPNLHSR8+AtVCZxA2OSy/M/2svs=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "2a1042259182962c5e054abf02a6bccd44146377",
+        "rev": "19144ed76bdaed285b4ea51a076484b2bdedfdae",
         "type": "github"
       },
       "original": {
@@ -230,11 +230,11 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1760284886,
-        "narHash": "sha256-TK9Kr0BYBQ/1P5kAsnNQhmWWKgmZXwUQr4ZMjCzWf2c=",
+        "lastModified": 1795911899,
+        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "cf3f5c4def3c7b5f1fc012b3d839575dbe552d43",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
         "type": "github"
       },
       "original": {
@@ -270,11 +270,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1773358730,
-        "narHash": "sha256-R4ADo/f2Y2AaPSdogHJ4pEIXGamQWr+QEFCKZrUEnaE=",
+        "lastModified": 1796015976,
+        "narHash": "sha256-QNxoKbSGiUlUg/OwZ99Ouf2m37qQanvtodSIUdxRO7U=",
         "ref": "refs/heads/master",
-        "rev": "62994746a81891e3f68e8771a5b36fb0ca12411a",
-        "revCount": 8,
+        "rev": "dda366657c745358fca5cb8948c8f8c09fc67fff",
+        "revCount": 10,
         "type": "git",
         "url": "https://tangled.org/cool-handle.ebil.club/ozone-nix"
       },
