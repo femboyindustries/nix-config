@@ -119,12 +119,28 @@ in {
       pds = {
         enable = true;
         domain = "at.yugoslavia.best";
-        package = pkgs.master.bluesky-pds.overrideAttrs {
-          preBuild = ''
+        package = pkgs.master.bluesky-pds.overrideAttrs (old: rec {
+          version = "0.4.600";
+          src = pkgs.fetchFromGitHub {
+            owner = "bluesky-social";
+            repo = "pds";
+            tag = "v${version}";
+            hash = "sha256-scSKGKUJ3KyQTtQDZoeouwXb+2k3ez0ixv6V0lTnIE8=";
+          };
+          sourceRoot = "${src.name}/service";
+          pnpmDeps = pkgs.master.fetchPnpmDeps {
+            inherit (old) pname;
+            inherit version src sourceRoot;
+            pnpm = pkgs.master.pnpm_10;
+            fetcherVersion = 4;
+            hash = "sha256-rIy6sydaXbewdQcscn11EvsXQOemPJIKIVLLEIwiYc4=";
+          };
+          
+          preBuild = (old.preBuild or "") + ''
             echo "export const hasExplicitSlur = () => false" > node_modules/@atproto/pds/dist/handle/explicit-slurs.js
             echo "export const reservedSubdomains = {}" > node_modules/@atproto/pds/dist/handle/reserved.js
           '';
-        };
+        });
         announcementsAccount = "did:plc:xivqcmlbofj64kl7px2az3vj";
       };
 
