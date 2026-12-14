@@ -185,6 +185,11 @@ in {
   networking = {
     firewall.allowPing = true;
 
+    hosts = {
+      # this is stupid, but prevents PDS issues during DNS issues
+      "127.0.0.1" = [ "at.yugoslavia.best" ];
+    };
+
     # pls don't add to these w/o documentation; use the free port range (48k-54k) for one-off uses
     #firewall.allowedTCPPorts = [];
   };
