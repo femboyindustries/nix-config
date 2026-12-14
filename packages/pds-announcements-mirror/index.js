@@ -55,13 +55,18 @@ async function fetchAnnouncements(cursor) {
 }
 
 async function cron() {
-  console.log('fetching bsky posts');
+  try {
+    console.log('fetching bsky posts');
 
-  await fetchAnnouncements();
+    await fetchAnnouncements();
 
-  announcements.sort((a, b) => -a.createdAt.localeCompare(b.createdAt));
+    announcements.sort((a, b) => -a.createdAt.localeCompare(b.createdAt));
 
-  await fs.writeFile(announcementsFile, JSON.stringify(announcements));
+    await fs.writeFile(announcementsFile, JSON.stringify(announcements));
+  } catch (err) {
+    console.error('cron failed:');
+    console.error(err);
+  }
 }
 
 setInterval(cron, FETCH_INTERVAL);
