@@ -85,6 +85,17 @@ in {
       CLOUDFLARE_DNS_API_TOKEN_FILE = "/etc/yugoslavia.best-cloudflare-secret";
     };
   };
+  
+  security.acme.certs."at.yugoslavia.fishing" = {
+    extraDomainNames = [ "*.at.yugoslavia.fishing" ];
+    dnsPropagationCheck = true;
+
+    # https://go-acme.github.io/lego/dns/cloudflare/index.html
+    dnsProvider = "cloudflare";
+    credentialFiles = {
+      CLOUDFLARE_DNS_API_TOKEN_FILE = "/etc/yugoslavia.fishing-cloudflare-secret";
+    };
+  };
 
   modules = {
     shell.fish.enable = true;
@@ -118,7 +129,8 @@ in {
 
       pds = {
         enable = true;
-        domain = "at.yugoslavia.best";
+        domain = "at.yugoslavia.fishing";
+        addDomains = [ ".at.yugoslavia.best" ];
         package = pkgs.master.bluesky-pds.overrideAttrs (old: rec {
           version = "0.4.600";
           src = pkgs.fetchFromGitHub {
@@ -187,7 +199,7 @@ in {
 
     hosts = {
       # this is stupid, but prevents PDS issues during DNS issues
-      "127.0.0.1" = [ "at.yugoslavia.best" ];
+      "127.0.0.1" = [ "at.yugoslavia.best" "at.yugoslavia.fishing" ];
     };
 
     # pls don't add to these w/o documentation; use the free port range (48k-54k) for one-off uses

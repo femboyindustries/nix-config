@@ -30,6 +30,12 @@ in {
       example = "pds.example.com";
     };
 
+    addDomains = mkOption {
+      type = types.listOf types.str;
+      default = [];
+      description = "Additional domains to offer as available handles. Needs to be taken in the form of .example.com";
+    };
+
     announcementsAccount = mkOption {
       type = types.str;
       default = null;
@@ -79,7 +85,11 @@ in {
         PDS_ACCEPTING_REPO_IMPORTS = "true"; # allow migrations
         PDS_BLOB_UPLOAD_LIMIT = "52428800";
 
-        PDS_SERVICE_HANDLE_DOMAINS = ".${cfg.domain},.pawjob.invalidhandle.com";
+        #PDS_SERVICE_HANDLE_DOMAINS = ".${cfg.domain},.pawjob.invalidhandle.com";
+        PDS_SERVICE_HANDLE_DOMAINS = concatStringsSep "," ([
+          ".${cfg.domain}"
+          ".pawjob.invalidhandle.com"
+        ] ++ cfg.addDomains);
 
         # invites
         PDS_INVITE_REQUIRED = "true";
@@ -93,12 +103,12 @@ in {
         PDS_TERMS_OF_SERVICE_URL = "https://youtu.be/QahiS1Tn_i4";
         PDS_CONTACT_EMAIL_ADDRESS = "pds@oat.zone";
         # branding (used in oauth provider)
-        PDS_LOGO_URL = "https://at.yugoslavia.best/favicon.png";
+        PDS_LOGO_URL = "https://${cfg.domain}/favicon.png";
         PDS_PRIMARY_COLOR = "#00ffff";
         PDS_ERROR_COLOR = "#ff00ff";
         PDS_WARNING_COLOR = "#ffff00";
-        PDS_BACKGROUND_DARK_URL = "https://at.yugoslavia.best/background.png";
-        PDS_BACKGROUND_LIGHT_URL = "https://at.yugoslavia.best/background.png";
+        PDS_BACKGROUND_DARK_URL = "https://${cfg.domain}/background.png";
+        PDS_BACKGROUND_LIGHT_URL = "https://${cfg.domain}/background.png";
 
         # database (sqlite)
         PDS_DATA_DIRECTORY = "/var/lib/pds/data";
@@ -219,8 +229,8 @@ in {
 
       environment = {
         PORT = toString cfg.announcementsPort;
-        PDS_BASE = "";
         ANNOUNCEMENTS_REPO = cfg.announcementsAccount;
+        PDS_BASE = "https://${cfg.domain}/";
         CACHE_DIR = "/var/lib/pds-announcements-mirror";
         NODE_ENV = "production";
       };
