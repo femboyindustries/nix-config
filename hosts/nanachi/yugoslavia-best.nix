@@ -2,8 +2,9 @@
 
 with lib;
 let
-  domain = "yugoslavia.best";
-  root = "/var/www/${domain}";
+  domain = "best.yugoslavia.fishing";
+  #root = "/var/www/${domain}";
+  root = "/var/www/yugoslavia.best";
 in {
   config = {
     modules.services.staticSites.${domain} = {
