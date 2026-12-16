@@ -183,6 +183,12 @@ in {
           try_files /background.png =404;
         '';
       };
+      locations."= /yugoslaviatransparent.png" = {
+        root = "/var/www/${cfg.domain}";
+        extraConfig = ''
+          try_files /yugoslaviatransparent.png =404;
+        '';
+      };
 
       locations."/" = {
         proxyPass = "http://127.0.0.1:${toString cfg.port}";
