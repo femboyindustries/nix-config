@@ -153,14 +153,12 @@ in {
           "pm.min_spare_servers" = 1;
           "pm.max_spare_servers" = 25;
         };
-        phpOptions = ''
-          display_errors = on;
-          
-          # fixes a possible webshell/RCE thru /evil.jpg/index.php
-          "cgi.fix_pathinfo" = 0;
-          # mitigate CVE-2026-115560 until 8.5.13
+        phpOptions = {
+          display_errors = "on";
+
+          # harden a lil against common php vuln vectors
           "session.upload_progress.enabled" = 0;
-        '';
+        };
         phpEnv."PATH" = lib.makeBinPath [ pkgs.php ];
         phpPackage = pkgs.php;
       };

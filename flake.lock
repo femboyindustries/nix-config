@@ -119,11 +119,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1786787210,
-        "narHash": "sha256-GheyT0txtE+NLhxdJitO5Mu85o1bPDin/hlMG0WQkT4=",
+        "lastModified": 1797513873,
+        "narHash": "sha256-aD01e7NyCFQem4II/X07vBlC5J4QdRBXIQM6npOPki8=",
         "ref": "refs/heads/main",
-        "rev": "4a302482ece4b041626c9492a42d61c75e427975",
-        "revCount": 6,
+        "rev": "f3a133c2fa383de107988f332178ab8c5a760523",
+        "revCount": 7,
         "type": "git",
         "url": "https://tangled.org/oat.zone/following-shim"
       },
@@ -215,16 +215,16 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796129256,
-        "narHash": "sha256-H0vk2GuDVlhalYyVAPNLHSR8+AtVCZxA2OSy/M/2svs=",
+        "lastModified": 1797511272,
+        "narHash": "sha256-Gynl/XvdmQi/Ui/74kW0k5BMjM9KNv4PgT9mUjs7ti0=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "19144ed76bdaed285b4ea51a076484b2bdedfdae",
+        "rev": "65faeb659bfe67dc22761b78865a0af974af90d6",
         "type": "github"
       },
       "original": {
         "id": "nixpkgs",
-        "ref": "release-26.05",
+        "ref": "release-26.11",
         "type": "indirect"
       }
     },

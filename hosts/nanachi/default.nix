@@ -77,7 +77,6 @@ in {
 
   security.acme.certs."at.yugoslavia.best" = {
     extraDomainNames = [ "*.at.yugoslavia.best" ];
-    dnsPropagationCheck = true;
 
     # https://go-acme.github.io/lego/dns/cloudflare/index.html
     dnsProvider = "cloudflare";
@@ -88,7 +87,6 @@ in {
   
   security.acme.certs."at.yugoslavia.fishing" = {
     extraDomainNames = [ "*.at.yugoslavia.fishing" ];
-    dnsPropagationCheck = true;
 
     # https://go-acme.github.io/lego/dns/cloudflare/index.html
     dnsProvider = "cloudflare";
