@@ -75,7 +75,7 @@ in {
     };
   };
 
-  security.acme.certs."at.yugoslavia.best" = {
+  /*security.acme.certs."at.yugoslavia.best" = {
     extraDomainNames = [ "*.at.yugoslavia.best" ];
 
     # https://go-acme.github.io/lego/dns/cloudflare/index.html
@@ -83,7 +83,7 @@ in {
     credentialFiles = {
       CLOUDFLARE_DNS_API_TOKEN_FILE = "/etc/yugoslavia.best-cloudflare-secret";
     };
-  };
+  };*/
   
   security.acme.certs."at.yugoslavia.fishing" = {
     extraDomainNames = [ "*.at.yugoslavia.fishing" ];
@@ -154,7 +154,7 @@ in {
         announcementsAccount = "did:plc:xivqcmlbofj64kl7px2az3vj";
       };
 
-      ozone = {
+      /*ozone = {
         enable = true;
         domain = "ozone.yugoslavia.best";
         serviceHandle = "moderation.at.yugoslavia.best";
@@ -163,7 +163,7 @@ in {
           "did:plc:7eansezz3nlumwc7gfuiaksv" # jade
           "did:plc:2oqojyy6wcdnrktx4gjcodzs" # mayf
         ];
-      };
+      };*/
 
       frp = {
         enable = true;

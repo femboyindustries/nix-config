@@ -51,8 +51,8 @@ in {
         "va11halla.oat.zone".dataDir = "/var/www/va11halla.oat.zone";
         "giger.yugoslavia.fishing".dataDir = "/var/www/giger.yugoslavia.fishing";
         "modfiles.oat.zone".dataDir = "/var/www/modfiles.oat.zone";
-        "shop.yugoslavia.best".dataDir = "/var/www/shop.yugoslavia.best";
-        "shop.yugoslavia.best".forceSSL = false;
+        #"shop.yugoslavia.best".dataDir = "/var/www/shop.yugoslavia.best";
+        #"shop.yugoslavia.best".forceSSL = false;
         #"tesco-underground-dev.oat.zone".dataDir = "/var/www/tesco-underground-dev.oat.zone";
         #"tesco-underground-dev.oat.zone".auth = { tesco = builtins.readFile /etc/tesco; };
         "oat.zone".dataDir = "/var/www/oat.zone";
@@ -68,10 +68,10 @@ in {
         "mayf.pink".dataDir = "/var/www/mayf.pink";
         "mayf.pink".php = true;
         "mayf.pink".phpHandlePathing = true;
-        "promotion.yugoslavia.best".dataDir = "/var/www/promotion.yugoslavia.best/public";
-        "promotion.yugoslavia.best".php = true;
-        "promotion.yugoslavia.best".phpHandlePathing = true;
-        "promotion.yugoslavia.best".forceSSL = false;
+        #"promotion.yugoslavia.best".dataDir = "/var/www/promotion.yugoslavia.best/public";
+        #"promotion.yugoslavia.best".php = true;
+        #"promotion.yugoslavia.best".phpHandlePathing = true;
+        #"promotion.yugoslavia.best".forceSSL = false;
         #"star.yugoslavia.best".dataDir = "/var/www/star.yugoslavia.best";
         #"star.yugoslavia.best".forceSSL = false;
         #"wint0r.zone".dataDir = "/var/www/wint0r.zone";
