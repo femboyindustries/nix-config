@@ -103,7 +103,7 @@ in {
         PDS_TERMS_OF_SERVICE_URL = "https://youtu.be/QahiS1Tn_i4";
         PDS_CONTACT_EMAIL_ADDRESS = "pds@oat.zone";
         # branding (used in oauth provider)
-        PDS_LOGO_URL = "https://${cfg.domain}/favicon.png";
+        PDS_LOGO_URL = "https://${cfg.domain}/favicon.webp";
         PDS_PRIMARY_COLOR = "#00ffff";
         PDS_ERROR_COLOR = "#ff00ff";
         PDS_WARNING_COLOR = "#ffff00";
@@ -175,6 +175,12 @@ in {
         root = "/var/www/${cfg.domain}";
         extraConfig = ''
           try_files /favicon.ico =404;
+        '';
+      };
+      locations."= /favicon.webp" = {
+        root = "/var/www/${cfg.domain}";
+        extraConfig = ''
+          try_files /favicon.webp =404;
         '';
       };
       locations."= /background.png" = {
