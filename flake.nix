@@ -2,26 +2,21 @@
   description = "Amalgamated, Bespoke Frosted Flakes";
 
   inputs = {
-    nixpkgs.url = "nixpkgs/release-26.11";
+    nixpkgs.url = "nixpkgs/nixos-26.11";
     nixpkgs-master.url = "nixpkgs/master";
 
     nixos-hardware.url = "github:nixos/nixos-hardware";
 
     post-cohost-blogger.url = "git+https://git.oat.zone/oat/post-cohost-blogger";
-    post-cohost-blogger.inputs.nixpkgs.follows = "nixpkgs"; # TODO: remove once nodejs fixes hit nixos-26.05
 
     nlw-api.url = "git+https://git.oat.zone/oat/nlw-api";
-    nlw-api.inputs.nixpkgs.follows = "nixpkgs"; # TODO: remove once nodejs fixes hit nixos-26.05
     cardgen.url = "git+https://git.oat.zone/oat/cardgen";
-    cardgen.inputs.nixpkgs.follows = "nixpkgs"; # TODO: remove once nodejs fixes hit nixos-26.05
     gd-icon-renderer-web.url = "github:oatmealine/gd-icon-renderer-web";
 
     following-shim.url = "git+https://tangled.org/oat.zone/following-shim";
-    following-shim.inputs.nixpkgs.follows = "nixpkgs"; # TODO: remove once nodejs fixes hit nixos-26.05
 
     ozone.url = "git+https://tangled.org/cool-handle.ebil.club/ozone-nix";
-    # it don't fucking work!! oops
-    #ozone.inputs.nixpkgs.follows = "nixpkgs"; # TODO: remove once nodejs fixes hit nixos-26.05
+    ozone.inputs.nixpkgs.follows = "nixpkgs"; # TODO: remove once flake updates to a ver that has #603772 merged
   };
 
   outputs = inputs @ { self, nixpkgs, nixpkgs-master, ... }:
